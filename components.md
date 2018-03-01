@@ -10,4 +10,7 @@
 
 6_Batteries 
 
-7_
+7_Arduino 
+
+8_charger 
+
