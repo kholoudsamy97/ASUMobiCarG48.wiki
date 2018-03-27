@@ -16,8 +16,7 @@
 
 ## 5_ Bluetooth module 
 
-### https://drive.google.com/open?id=17NCRD7Q02bEF8mXxnBMbK3T3sD4ER3e_
-
+### https://drive.google.com/open?id=1Vh8oTtoWPooEXpmlFn8MH3dPZGj5ztCl
 ## 6_Batteries & charger  
 
 ### https://drive.google.com/open?id=1jwRmRaOtG3UETFAKNJWoORAUwQCBAzDK
