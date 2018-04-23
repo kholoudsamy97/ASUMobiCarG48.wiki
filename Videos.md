@@ -3,3 +3,6 @@
 ## 1-this video contain motion of our car in 4 direction and supplied with ultrasonic to avoid obstacles
 
 ### https://youtu.be/n4gt-SQXNxA
+
+## 2- In this video our car tracing any track (line follower)
+### https://www.youtube.com/watch?v=duUhlHLyzvM
