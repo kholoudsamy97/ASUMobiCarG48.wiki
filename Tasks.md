@@ -54,13 +54,13 @@ _ basma hassan mohamed
 
 _ gehad osama ahmed
       
-6 - work on angle code
+# 6 - work on angle code
 
 _ gehad osama ahmed
 
 _ aya hassan kamel 
 
-7 - work on movement mode code
+# 7 - work on movement mode code
 
  _ aya mohamed ibrahim 
 
